@@ -46,13 +46,13 @@ Algorithm
 clc;
 clear;
 close;
-am = 4;        
-fm = 100;      
-ac = 6;       
-fc = 1000;    
-fs = 10000;    
+am = 5;        
+fm = 10;      
+ac = 10;       
+fc = 100;    
+fs = 1000;    
 t = 0:1/fs:2/fm;
-kp = 1;      
+kp = 3.5;      
 em = am * cos(2 * %pi * fm * t);
 ec = ac * cos(2 * %pi * fc * t);
 epm = ac * cos((2 * %pi * fc * t) + kp * em);
@@ -77,13 +77,16 @@ xlabel("Time (s)");
 ylabel("Amplitude");
 ```
 # TABULATION
-<img width="839" height="1600" alt="image" src="https://github.com/user-attachments/assets/b24fc09b-9d98-4933-bdd6-b530db7ce8a9" />
+<img width="692" height="1280" alt="image" src="https://github.com/user-attachments/assets/d54497d8-3bed-4c03-96b8-2fcaee52495b" />
+
 
 # CALCULATION
-<img width="1076" height="1599" alt="image" src="https://github.com/user-attachments/assets/4488eb09-81ae-43f0-9f17-68f3393c084c" />
-<img width="1370" height="1600" alt="image" src="https://github.com/user-attachments/assets/ad46a804-1a45-42c0-82b0-24c28d603849" />
+<img width="804" height="1280" alt="image" src="https://github.com/user-attachments/assets/187f8307-05be-4adf-a8f8-d11d7e8283ca" />
+<img width="1600" height="1155" alt="image" src="https://github.com/user-attachments/assets/45651bdb-a60b-4dc5-97bb-97f3e442910d" />
+
 # MODEL GRAPH
-![Uploading image.png…]()
+<img width="1599" height="1580" alt="image" src="https://github.com/user-attachments/assets/d3354f14-a10c-4d44-818a-d0a02a1e9479" />
+
 
 
 # RESULT
